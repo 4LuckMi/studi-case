@@ -1,0 +1,12 @@
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\App.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\config\JPAConfig.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\dao\BaseDAO.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\dao\BookDAO.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\dao\MemberDAO.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\dao\RentDAO.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\delivery\controller\BookController.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\delivery\server.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\model\Book.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\model\Members.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\model\Rentals.java
+C:\Users\ACER\peminjaman\src\main\java\com\perpus\management\service\BookService.java

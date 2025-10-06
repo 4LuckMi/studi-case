@@ -1,0 +1,1053 @@
+2025-10-06 10:55:30.407 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 10:55:35.597 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 10:57:37.281 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 10:57:37.353 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 10:57:38.071 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 10:57:38.997 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 10:57:40.820 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 10:57:41.042 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 10:58:20.353 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 11:01:57.921 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 11:01:57.985 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 11:01:58.567 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 11:01:59.469 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 11:02:02.042 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 11:02:02.233 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 11:02:10.610 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        books
+        (author, stock, title) 
+    [34mvalues[0m
+        (?, ?, ?)
+2025-10-06 11:02:10.615 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 11:02:10.616 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [1]
+2025-10-06 11:02:10.616 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 11:02:18.181 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 11:04:20.819 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 11:04:20.872 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 11:04:21.419 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 11:04:22.259 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 11:04:24.175 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 11:04:24.320 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 11:06:01.715 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 11:06:01.772 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 11:06:02.344 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 11:06:03.195 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 11:06:05.285 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 11:06:05.419 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 11:06:11.370 [main] INFO  c.perpus.management.config.JPAConfig - Successfully to Disconnect
+2025-10-06 12:32:52.229 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:32:52.367 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:32:53.212 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:32:54.206 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:32:56.911 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:32:57.135 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:33:05.276 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 12:35:06.819 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:35:06.875 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:35:07.449 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:35:08.260 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:35:10.311 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:35:10.514 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:48:36.238 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:48:36.300 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:48:36.936 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:48:37.923 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:48:39.861 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:48:40.041 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:48:59.456 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        [34mmember[0m
+        (isAvailabe, createAt, email, full_name, updateAt) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?)
+2025-10-06 12:48:59.466 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BOOLEAN) <- [false]
+2025-10-06 12:48:59.467 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP) <- [null]
+2025-10-06 12:48:59.467 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [0]
+2025-10-06 12:48:59.468 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [satrio]
+2025-10-06 12:48:59.468 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP) <- [null]
+2025-10-06 12:51:45.748 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:51:45.809 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:51:46.383 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:51:47.193 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:51:49.142 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:51:49.344 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:51:54.062 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 12:55:48.845 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:55:48.938 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:55:49.555 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:55:50.500 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:55:52.610 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:55:52.772 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:55:59.651 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 12:56:32.846 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:56:32.920 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:56:33.501 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:56:34.389 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:56:36.591 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:56:36.750 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:56:42.599 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 12:57:48.358 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 12:57:48.420 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 12:57:48.990 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 12:57:49.886 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 12:57:52.115 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 12:57:52.292 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 12:57:57.466 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 12:58:29.107 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        [34mmember[0m
+        (isAvailabe, createAt, email, full_name, updateAt) 
+    [34mvalues[0m
+        (?, ?, ?, ?, ?)
+2025-10-06 12:58:29.108 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BOOLEAN) <- [false]
+2025-10-06 12:58:29.109 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP) <- [null]
+2025-10-06 12:58:29.109 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [satrio@gmail.com]
+2025-10-06 12:58:29.109 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [satrio]
+2025-10-06 12:58:29.109 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP) <- [null]
+2025-10-06 13:01:26.773 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 13:02:06.543 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0
+2025-10-06 13:10:35.330 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:10:35.391 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:10:35.951 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:10:36.772 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:10:38.600 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:10:38.755 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:10:46.088 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 13:10:52.275 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 13:10:52.276 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 13:19:18.080 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:19:18.142 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:19:18.670 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:19:19.562 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:19:21.474 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:19:21.661 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:19:27.396 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 13:27:24.213 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:27:24.267 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:27:24.858 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:27:25.751 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:27:27.769 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:27:27.943 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:27:32.758 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 13:27:36.782 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 13:27:36.783 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 13:29:38.090 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:29:38.161 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:29:38.779 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:29:39.628 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:29:41.431 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:29:41.589 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:29:47.057 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 13:29:51.879 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0 
+    [34mwhere[0m
+        b1_0.id=?
+2025-10-06 13:29:51.881 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2025-10-06 13:39:53.270 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:39:53.348 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:39:54.044 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:39:54.883 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:39:56.771 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:39:56.930 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:40:01.126 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 13:40:03.383 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 13:40:36.914 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0 
+    [34mleft[0m [34mjoin[0m
+        books b1_0 
+            [34mon[0m b1_0.id=r1_0.books_id 
+    [34mwhere[0m
+        r1_0.id=?
+2025-10-06 13:40:36.917 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 13:45:56.719 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 13:45:56.828 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 13:45:57.582 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 13:45:58.698 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 13:46:01.274 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 13:46:01.361 [main] DEBUG org.hibernate.SQL - 
+    [34malter[0m [34mtable[0m [34mif[0m [34mexists[0m books 
+       [34madd[0m [34mcolumn[0m isAvailable [34mboolean[0m [34mnot[0m [34mnull[0m
+2025-10-06 13:46:01.385 [main] WARN  o.h.t.s.i.ExceptionHandlerLoggedImpl - GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table if exists books 
+       add column isAvailable boolean not null" via JDBC [ERROR: column "isavailable" of relation "books" contains null values]
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table if exists books 
+       add column isAvailable boolean not null" via JDBC [ERROR: column "isavailable" of relation "books" contains null values]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:93)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:573)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:513)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:331)
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:82)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:230)
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:109)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:267)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:142)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:139)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:350)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:436)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1459)
+	at org.hibernate.jpa.HibernatePersistenceProvider.createEntityManagerFactory(HibernatePersistenceProvider.java:56)
+	at jakarta.persistence.Persistence.createEntityManagerFactory(Persistence.java:90)
+	at jakarta.persistence.Persistence.createEntityManagerFactory(Persistence.java:66)
+	at com.perpus.management.config.JPAConfig.getEntityManagerFactory(JPAConfig.java:19)
+	at com.perpus.management.config.JPAConfig.connect(JPAConfig.java:30)
+	at com.perpus.management.delivery.server.serve(server.java:52)
+	at com.perpus.management.App.main(App.java:11)
+Caused by: org.postgresql.util.PSQLException: ERROR: column "isavailable" of relation "books" contains null values
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2736)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:525)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:435)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:357)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:342)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:318)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:313)
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:79)
+	... 22 common frames omitted
+2025-10-06 13:46:01.455 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 13:46:20.452 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        books
+        (author, isAvailable, stock, title) 
+    [34mvalues[0m
+        (?, ?, ?, ?)
+2025-10-06 13:46:20.460 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [dongeng]
+2025-10-06 13:46:20.461 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BOOLEAN) <- [false]
+2025-10-06 13:46:20.462 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:INTEGER) <- [2]
+2025-10-06 13:46:20.463 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Sang kuriang]
+2025-10-06 13:46:20.480 [main] WARN  org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 0, SQLState: 42703
+2025-10-06 13:46:20.480 [main] WARN  org.hibernate.orm.jdbc.error - ERROR: kolom  « isavailable » dari relasi « books » tidak ada
+  Position: 27
+2025-10-06 14:02:22.438 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 14:02:22.554 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 14:02:23.349 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 14:02:24.336 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 14:02:26.754 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 14:02:26.939 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 14:02:33.414 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 14:02:39.289 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:02:57.625 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0 
+    [34mleft[0m [34mjoin[0m
+        books b1_0 
+            [34mon[0m b1_0.id=r1_0.books_id 
+    [34mwhere[0m
+        r1_0.id=?
+2025-10-06 14:02:57.627 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:12:11.091 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 14:12:11.221 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 14:12:12.574 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 14:12:13.595 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 14:12:17.441 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 14:12:17.832 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 14:12:40.797 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        books
+        (author, stock, title) 
+    [34mvalues[0m
+        (?, ?, ?)
+2025-10-06 14:12:40.802 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:12:40.802 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [1]
+2025-10-06 14:12:40.802 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:12:47.637 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 14:12:58.959 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 14:13:03.689 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 14:13:03.689 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2025-10-06 14:13:03.705 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        books 
+    [34mset[0m
+        author=?,
+        stock=?,
+        title=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:13:03.708 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:13:03.708 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [0]
+2025-10-06 14:13:03.708 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:13:03.708 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [1]
+2025-10-06 14:13:03.717 [main] DEBUG org.hibernate.SQL - 
+    [34minsert[0m 
+    [34minto[0m
+        rental
+        (books_id, member_id, rent_date, return_date) 
+    [34mvalues[0m
+        (?, ?, ?, ?)
+2025-10-06 14:13:03.717 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:13:03.717 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2025-10-06 14:13:03.719 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP) <- [2025-10-06T14:13:03.715726100]
+2025-10-06 14:13:03.720 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP) <- [null]
+2025-10-06 14:13:03.737 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:13:24.972 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        rental 
+    [34mset[0m
+        books_id=?,
+        member_id=?,
+        rent_date=?,
+        return_date=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:13:24.972 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:13:24.973 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2025-10-06 14:13:24.973 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP) <- [2025-10-06T14:13:24.971119]
+2025-10-06 14:13:24.974 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP) <- [null]
+2025-10-06 14:13:24.974 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BIGINT) <- [1]
+2025-10-06 14:13:24.978 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        books 
+    [34mset[0m
+        author=?,
+        stock=?,
+        title=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:13:24.979 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:13:24.979 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [1]
+2025-10-06 14:13:24.979 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:13:24.979 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [1]
+2025-10-06 14:13:24.982 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:13:34.442 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:14:41.912 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:14:43.020 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        rental 
+    [34mset[0m
+        books_id=?,
+        member_id=?,
+        rent_date=?,
+        return_date=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:14:43.021 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:14:43.021 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2025-10-06 14:14:43.021 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP) <- [2025-10-06T14:14:43.019886400]
+2025-10-06 14:14:43.022 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP) <- [null]
+2025-10-06 14:14:43.023 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BIGINT) <- [1]
+2025-10-06 14:14:43.034 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        books 
+    [34mset[0m
+        author=?,
+        stock=?,
+        title=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:14:43.035 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:14:43.035 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [2]
+2025-10-06 14:14:43.035 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:14:43.035 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [1]
+2025-10-06 14:14:43.038 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:14:52.141 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:15:50.914 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:20:14.341 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 14:20:14.408 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 14:20:15.154 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 14:20:16.106 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 14:20:17.988 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 14:20:18.155 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 14:20:24.392 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:20:24.423 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0 
+    [34mwhere[0m
+        b1_0.id=?
+2025-10-06 14:20:24.424 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:20:24.462 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 14:20:24.464 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2025-10-06 14:20:36.480 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        rental 
+    [34mset[0m
+        books_id=?,
+        member_id=?,
+        rent_date=?,
+        return_date=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:20:36.486 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:20:36.488 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2025-10-06 14:20:36.489 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP) <- [2025-10-06T14:20:36.438136700]
+2025-10-06 14:20:36.490 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP) <- [null]
+2025-10-06 14:20:36.491 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BIGINT) <- [1]
+2025-10-06 14:20:36.508 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        books 
+    [34mset[0m
+        author=?,
+        stock=?,
+        title=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:20:36.509 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:20:36.509 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [3]
+2025-10-06 14:20:36.509 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:20:36.509 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [1]
+2025-10-06 14:20:36.521 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:21:33.794 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 14:21:33.848 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 14:21:34.380 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 14:21:35.162 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 14:21:37.267 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 14:21:37.445 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 14:21:41.901 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0
+2025-10-06 14:21:54.191 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:21:54.214 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 14:21:54.216 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2025-10-06 14:21:56.119 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        rental 
+    [34mset[0m
+        books_id=?,
+        member_id=?,
+        rent_date=?,
+        return_date=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:21:56.124 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:21:56.125 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2025-10-06 14:21:56.126 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP) <- [2025-10-06T14:20:36.438137]
+2025-10-06 14:21:56.128 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP) <- [2025-10-06T14:21:56.038475400]
+2025-10-06 14:21:56.129 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BIGINT) <- [1]
+2025-10-06 14:21:56.148 [main] DEBUG org.hibernate.SQL - 
+    [34mupdate[0m
+        books 
+    [34mset[0m
+        author=?,
+        stock=?,
+        title=? 
+    [34mwhere[0m
+        id=?
+2025-10-06 14:21:56.149 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [contoh]
+2025-10-06 14:21:56.150 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [4]
+2025-10-06 14:21:56.150 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [contoh]
+2025-10-06 14:21:56.151 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [1]
+2025-10-06 14:21:56.171 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:22:00.871 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:23:37.342 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: library-pu]
+2025-10-06 14:23:37.432 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 7.1.2.Final
+2025-10-06 14:23:38.102 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-10-06 14:23:38.858 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.6
+	Default catalog/schema: library/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-10-06 14:23:40.766 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-06 14:23:40.908 [main] INFO  c.perpus.management.config.JPAConfig - Successfully
+2025-10-06 14:23:58.018 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        r1_0.id,
+        r1_0.books_id,
+        r1_0.member_id,
+        r1_0.rent_date,
+        r1_0.return_date 
+    [34mfrom[0m
+        rental r1_0
+2025-10-06 14:23:58.042 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        b1_0.id,
+        b1_0.author,
+        b1_0.stock,
+        b1_0.title 
+    [34mfrom[0m
+        books b1_0 
+    [34mwhere[0m
+        b1_0.id=?
+2025-10-06 14:23:58.043 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [1]
+2025-10-06 14:23:58.063 [main] DEBUG org.hibernate.SQL - 
+    [34mselect[0m
+        m1_0.id,
+        m1_0.isAvailabe,
+        m1_0.createAt,
+        m1_0.email,
+        m1_0.full_name,
+        m1_0.updateAt 
+    [34mfrom[0m
+        [34mmember[0m m1_0 
+    [34mwhere[0m
+        m1_0.id=?
+2025-10-06 14:23:58.066 [main] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]

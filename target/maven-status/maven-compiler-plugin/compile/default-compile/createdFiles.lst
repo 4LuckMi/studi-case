@@ -1,0 +1,15 @@
+com\perpus\management\model\Members.class
+com\perpus\management\App.class
+com\perpus\management\dao\BaseDAO.class
+com\perpus\management\model\Book$BookBuilder.class
+com\perpus\management\config\JPAConfig.class
+com\perpus\management\dao\MemberDAO.class
+com\perpus\management\dao\BookDAO.class
+com\perpus\management\dao\RentDAO.class
+com\perpus\management\model\Rentals$RentalsBuilder.class
+com\perpus\management\model\Book.class
+com\perpus\management\model\Members$MembersBuilder.class
+com\perpus\management\model\Rentals.class
+com\perpus\management\service\BookService.class
+com\perpus\management\delivery\controller\BookController.class
+com\perpus\management\delivery\server.class
