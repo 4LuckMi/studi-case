@@ -11,5 +11,6 @@ com\perpus\management\model\Book.class
 com\perpus\management\model\Members$MembersBuilder.class
 com\perpus\management\model\Rentals.class
 com\perpus\management\service\BookService.class
+com\perpus\management\delivery\controller\MemberController.class
 com\perpus\management\delivery\controller\BookController.class
 com\perpus\management\delivery\server.class

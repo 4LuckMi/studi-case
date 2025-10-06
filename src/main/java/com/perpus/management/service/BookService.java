@@ -25,4 +25,9 @@ public class BookService {
     public List<Book> findAll() {return bookDAO.list();}
 
     public void deleteById(Long id) {bookDAO.delete(id);}
+
+//    public void updateBook(Book book) {
+//        if(book.getStock() < 0) throw new EntityNotFoundException("Book Stock Not Enough");
+//        bookDAO.save(book);
+//        }
 }

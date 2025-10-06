@@ -1,5 +1,6 @@
 package com.perpus.management.delivery.controller;
 
+import com.perpus.management.dao.BookDAO;
 import com.perpus.management.model.Book;
 import com.perpus.management.service.BookService;
 
@@ -23,6 +24,7 @@ public class BookController {
         switch(choice) {
             case 1 -> createHandler();
             case 2 -> listBook();
+            case 3 -> updateHandler();
             case 4 -> deleteBook();
             case 5 -> {
                 return;
@@ -46,6 +48,26 @@ public class BookController {
     }
 
     private void updateHandler() {
+        System.out.println("==== BOOK UPDATE ====");
+        System.out.print("ID Book: ");
+        Long bookID = Long.parseLong((scanner.nextLine()));
+
+        Book book = bookService.findById(bookID);
+        if (book == null) {
+            System.out.println("Book not found");
+            return;
+        }
+
+        System.out.print("Name Book: ");
+        String bookName = scanner.nextLine();
+        if (!bookName.isEmpty()) book.setTitle(bookName);
+
+        System.out.print("Author Book: ");
+        String bookAuthor = scanner.nextLine();
+        if (!bookAuthor.isEmpty()) book.setAuthor(bookAuthor);
+
+        bookService.addAndUpdateBook(book);
+        System.out.println("Book Updated");
     }
 
     private void listBook() {

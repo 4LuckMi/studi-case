@@ -1,5 +1,6 @@
 package com.perpus.management.dao;
 
+import com.perpus.management.model.Members;
 import com.perpus.management.model.Rentals;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityTransaction;
@@ -36,5 +37,14 @@ public class RentDAO implements BaseDAO<Rentals, Long> {
     @Override
     public void delete(Long aLong) {
 
+    }
+
+    public List<Rentals> findBorrowedBooks() {
+        return em.createQuery("SELECT r from Rentals r where r.return_date IS NULL ").getResultList();
+    }
+
+
+    public List<Rentals> findMemberBorrowedBooks() {
+        return em.createQuery("select m.name, count(r.id) from Rentals r join r.member m where r.return_date is null group by m.name").getResultList();
     }
 }
